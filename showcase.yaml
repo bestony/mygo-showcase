@@ -1286,3 +1286,14 @@
   author: xueelf
   mode: native
   image: images/textend.jpg
+
+- name: TeleTidy
+  description: >-
+    A native desktop app for macOS, Windows, and Linux to clean up Telegram
+    bots, channels, groups, restricted chats, and contacts in bulk. It connects
+    directly to Telegram from your machine with range selection, join-date
+    sorting, system tray progress, and 51 languages.
+  url: https://github.com/bestony/teletidy
+  author: bestony
+  mode: native
+  image: images/teletidy.jpg
